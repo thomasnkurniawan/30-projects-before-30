@@ -18,4 +18,4 @@ I’m a frontend engineer building 30 small projects before I turn 30.
 February – June
 
 📂 Projects:
-See progress below 👇
+See full project progress here → [progress.md](./progress.md)
